@@ -16,6 +16,8 @@ if (folderBrowser) {
 	};
 	tabs.forEach((tab, index) => {
 		const panel = document.getElementById(tab.getAttribute('aria-controls'));
+		const toolCount = panel.querySelectorAll('.tool-card').length;
+		panel.querySelector('.folder-count').textContent = `${toolCount} ${toolCount === 1 ? 'tool' : 'tools'}`;
 		panel.setAttribute('role', 'tabpanel');
 		panel.setAttribute('aria-labelledby', tab.id);
 		panel.removeAttribute('aria-label');
