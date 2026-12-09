@@ -5,7 +5,8 @@ The intention of these little tools is to (a) provide administrative staff worki
 Each page keeps its structure in HTML, its page styles in a matching CSS file,
 and its interactive behavior in a matching JavaScript file:
 
-- `index.html` and `index.css`. The index does not need JavaScript.
+- `index.html`, `index.css`, and `index.js`. The main index groups tools into Leaves
+  and Compensation folder tabs; all tools remain available without JavaScript.
 - `leavedates.html`, `leavedates.css`, and `leavedates.js`.
 - `unpaidpartialpay.html`, `unpaidpartialpay.css`, and `unpaidpartialpay.js`.
 - `entitlementcalculator.html`, `entitlementcalculator.css`, and `entitlementcalculator.js`.
