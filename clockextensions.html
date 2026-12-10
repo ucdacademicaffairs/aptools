@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Estimate academic notice dates and mid-year deadlines with up to two clock extensions.">
+	<title>Clock Extension Dates | UC Davis Academic Affairs</title>
+	<link rel="stylesheet" href="site.css">
+	<link rel="stylesheet" href="clockextensions.css">
+	<script src="clockextensions.js" defer></script>
+</head>
+
+<body>
+	<a class="skip-link" href="#main-content">Skip to main content</a>
+	<header class="page-header">
+		<div class="site-container header-content header-with-nav">
+			<div>
+				<p class="university-name">University of California, Davis</p>
+				<p class="site-name"><a class="site-home" href="index.html">Academic Affairs</a></p>
+			</div>
+			<a class="all-tools-link" href="index.html">All Tools <span aria-hidden="true">&rarr;</span></a>
+		</div>
+	</header>
+
+	<main id="main-content" class="calculator">
+		<div class="calculator-heading">
+			<h1>Clock Extension Dates</h1>
+			<p>Estimate how confirmed clock extensions shift an academic notice date.</p>
+		</div>
+
+		<div class="calculator-layout">
+			<section class="panel" aria-labelledby="appointment-heading">
+				<h2 id="appointment-heading">Appointment details</h2>
+				<div class="field">
+					<label for="appointment-start">Appointment Start Date</label>
+					<input id="appointment-start" type="date" required>
+				</div>
+				<div class="field">
+					<label for="notice-rule">Notice Rule</label>
+					<select id="notice-rule">
+						<option value="one-year">1-year notice (7th year)</option>
+						<option value="sixty-day">60-day notice (8th year)</option>
+					</select>
+				</div>
+				<div class="field">
+					<label for="extensions">Confirmed extensions</label>
+					<select id="extensions">
+						<option value="0">None</option>
+						<option value="1">One extension</option>
+						<option value="2">Two extensions</option>
+					</select>
+				</div>
+				<label class="checkbox-field">
+					<input id="include-mid-year" type="checkbox">
+					Include mid-year deadline
+				</label>
+			</section>
+
+			<section class="panel" aria-labelledby="results-heading">
+				<h2 id="results-heading">Estimated dates</h2>
+				<div aria-live="polite" aria-atomic="true">
+					<p id="results-prompt" class="results-prompt" hidden>Enter an appointment start date to see estimates.</p>
+					<div id="notice-results" hidden>
+						<div class="notice-dates">
+							<div class="notice-date">
+								<span>Original notice date</span>
+								<time id="original-date"></time>
+							</div>
+							<div class="notice-date adjusted-date">
+								<span>Adjusted notice date</span>
+								<time id="adjusted-date"></time>
+							</div>
+						</div>
+						<div id="mid-year-result" class="mid-year-result" hidden>
+							<span>Mid-year deadline</span>
+							<time id="mid-year-date"></time>
+						</div>
+					</div>
+				</div>
+				<details id="calculation-details" hidden>
+					<summary>Show Your Work</summary>
+					<dl id="calculation-steps"></dl>
+				</details>
+				<noscript><p class="results-prompt">Enable JavaScript to calculate dates.</p></noscript>
+			</section>
+		</div>
+	</main>
+
+	<footer class="page-footer">
+		<div class="site-container footer-content">
+			<p>UC Davis <span aria-hidden="true">&middot;</span> Academic Affairs</p>
+			<p class="copyright">&copy; 2026 Regents of the University of California, Davis campus. All rights reserved.</p>
+		</div>
+	</footer>
+</body>
+
+</html>

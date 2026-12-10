@@ -4,7 +4,7 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta name="description" content="Academic Affairs tools for UC Davis academic personnel. Plan leave dates, calculate Above Scale salary scenarios, and summarize leave entitlements.">
+	<meta name="description" content="Academic Affairs tools for UC Davis academic personnel. Plan leave dates, summarize leave entitlements, estimate clock extension dates, and explore Above Scale salary scenarios.">
 	<title>Academic Affairs Tools | UC Davis</title>
 	<link rel="stylesheet" href="index.css">
 	<link rel="stylesheet" href="site.css">
@@ -28,7 +28,7 @@
 	<main id="main-content" class="container">
 		<div class="page-intro">
 			<h1>Academic Personnel Tools</h1>
-			<p class="intro-description">Practical tools for planning leaves, understanding entitlements, and exploring compensation.</p>
+			<p class="intro-description">Explore tools for leaves, compensation, and advancements.</p>
 		</div>
 
 		<div class="folder-browser">
@@ -38,6 +38,9 @@
 				</button>
 				<button class="folder-tab" id="compensation-tab" type="button" role="tab" aria-controls="compensation-panel" aria-selected="false" tabindex="-1">
 					<span class="folder-label">Compensation</span>
+				</button>
+				<button class="folder-tab" id="advancements-tab" type="button" role="tab" aria-controls="advancements-panel" aria-selected="false" tabindex="-1">
+					<span class="folder-label">Advancements</span>
 				</button>
 			</div>
 			<section class="folder-panel" id="leaves-panel" aria-label="Leaves">
@@ -90,6 +93,18 @@
 							<h2 id="above-scale-heading">Above Scale Calculator</h2>
 							<p>Calculate first and further Above Scale salary amounts for General Campus and the Health Sciences Compensation Plan.</p>
 							<a class="launch-button" href="abovescalecalculator.html">Explore salary scenarios <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7 M7 7h10v10"/></svg></a>
+						</div>
+					</article>
+				</div>
+			</section>
+			<section class="folder-panel" id="advancements-panel" aria-label="Advancements">
+				<p class="folder-count">1 tool</p>
+				<div class="tools-grid">
+					<article class="tool-card" aria-labelledby="clock-extensions-heading">
+						<div class="tool-content">
+							<h2 id="clock-extensions-heading">Clock Extension Dates</h2>
+							<p>Estimate original and adjusted notice dates and mid-year deadlines for the 7th-year and 8th-year calculations.</p>
+							<a class="launch-button" href="clockextensions.html">Calculate clock extension dates <span aria-hidden="true">↗</span></a>
 						</div>
 					</article>
 				</div>
