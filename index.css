@@ -488,6 +488,12 @@ h2 {
 
 }
 
+@media (max-width: 380px) {
+	.tools-home .folder-tab {
+		font-size: 0.75rem;
+	}
+}
+
 @media (pointer: coarse) {
 	.tools-home .launch-button {
 		min-height: 44px;

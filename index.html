@@ -33,16 +33,48 @@
 
 		<div class="folder-browser">
 			<div class="folder-tabs" role="tablist" aria-label="Tool categories" hidden>
-				<button class="folder-tab" id="leaves-tab" type="button" role="tab" aria-controls="leaves-panel" aria-selected="true">
-					<span class="folder-label">Leaves</span>
+				<button class="folder-tab" id="advancements-tab" type="button" role="tab" aria-controls="advancements-panel" aria-selected="true">
+					<span class="folder-label">Advancements</span>
 				</button>
 				<button class="folder-tab" id="compensation-tab" type="button" role="tab" aria-controls="compensation-panel" aria-selected="false" tabindex="-1">
 					<span class="folder-label">Compensation</span>
 				</button>
-				<button class="folder-tab" id="advancements-tab" type="button" role="tab" aria-controls="advancements-panel" aria-selected="false" tabindex="-1">
-					<span class="folder-label">Advancements</span>
+				<button class="folder-tab" id="leaves-tab" type="button" role="tab" aria-controls="leaves-panel" aria-selected="false" tabindex="-1">
+					<span class="folder-label">Leaves</span>
 				</button>
 			</div>
+			<section class="folder-panel" id="advancements-panel" aria-label="Advancements">
+				<p class="folder-count">1 tool</p>
+				<div class="tools-grid">
+					<article class="tool-card" aria-labelledby="clock-extensions-heading">
+						<div class="tool-content">
+							<div class="document-heading">
+								<span class="document-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+								<span class="document-kind">Clock extensions</span>
+							</div>
+							<h2 id="clock-extensions-heading">Clock Extension Dates</h2>
+							<p>Estimate original and adjusted notice dates and mid-year deadlines for the 7th-year and 8th-year calculations.</p>
+							<a class="launch-button" href="clockextensions.html">Calculate clock extension dates <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7 M7 7h10v10"/></svg></a>
+						</div>
+					</article>
+				</div>
+			</section>
+			<section class="folder-panel" id="compensation-panel" aria-label="Compensation">
+				<p class="folder-count">1 tool</p>
+				<div class="tools-grid">
+					<article class="tool-card" aria-labelledby="above-scale-heading">
+						<div class="tool-content">
+							<div class="document-heading">
+								<span class="document-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8 M8 10h.01 M12 10h.01 M16 10h.01 M8 14h.01 M12 14h.01 M16 14v4 M8 18h.01 M12 18h.01"/></svg></span>
+								<span class="document-kind">For General Campus and HSCP</span>
+							</div>
+							<h2 id="above-scale-heading">Above Scale Calculator</h2>
+							<p>Calculate first and further Above Scale salary amounts for General Campus and the Health Sciences Compensation Plan.</p>
+							<a class="launch-button" href="abovescalecalculator.html">Explore salary scenarios <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7 M7 7h10v10"/></svg></a>
+						</div>
+					</article>
+				</div>
+			</section>
 			<section class="folder-panel" id="leaves-panel" aria-label="Leaves">
 				<p class="folder-count">3 tools</p>
 				<div class="tools-grid">
@@ -77,34 +109,6 @@
 							<h2 id="partial-pay-heading">Unpaid &amp; Partial Pay Leave Calculator</h2>
 							<p>Calculate unpaid and partial pay leave amounts for Quarter or Semester service periods.</p>
 							<a class="launch-button" href="unpaidpartialpay.html">Calculate leave pay <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7 M7 7h10v10"/></svg></a>
-						</div>
-					</article>
-				</div>
-			</section>
-			<section class="folder-panel" id="compensation-panel" aria-label="Compensation">
-				<p class="folder-count">1 tool</p>
-				<div class="tools-grid">
-					<article class="tool-card" aria-labelledby="above-scale-heading">
-						<div class="tool-content">
-							<div class="document-heading">
-								<span class="document-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8 M8 10h.01 M12 10h.01 M16 10h.01 M8 14h.01 M12 14h.01 M16 14v4 M8 18h.01 M12 18h.01"/></svg></span>
-								<span class="document-kind">For General Campus and HSCP</span>
-							</div>
-							<h2 id="above-scale-heading">Above Scale Calculator</h2>
-							<p>Calculate first and further Above Scale salary amounts for General Campus and the Health Sciences Compensation Plan.</p>
-							<a class="launch-button" href="abovescalecalculator.html">Explore salary scenarios <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7 M7 7h10v10"/></svg></a>
-						</div>
-					</article>
-				</div>
-			</section>
-			<section class="folder-panel" id="advancements-panel" aria-label="Advancements">
-				<p class="folder-count">1 tool</p>
-				<div class="tools-grid">
-					<article class="tool-card" aria-labelledby="clock-extensions-heading">
-						<div class="tool-content">
-							<h2 id="clock-extensions-heading">Clock Extension Dates</h2>
-							<p>Estimate original and adjusted notice dates and mid-year deadlines for the 7th-year and 8th-year calculations.</p>
-							<a class="launch-button" href="clockextensions.html">Calculate clock extension dates <span aria-hidden="true">↗</span></a>
 						</div>
 					</article>
 				</div>
