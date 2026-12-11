@@ -6,6 +6,8 @@
 	<meta name="description" content="Add leave periods, select applicable entitlements, and summarize calendar days and weekdays by entitlement.">
 	<title>Entitlement Leave Calculator | Academic Affairs</title>
 	<link rel="stylesheet" href="site.css">
+	<script src="header.js" defer></script>
+	<script src="footer.js" defer></script>
 	<link rel="stylesheet" href="entitlementcalculator.css">
 	<link rel="stylesheet" href="entitlementcalculator-print.css">
 	<script src="entitlementcalculator.js" defer></script>
@@ -13,15 +15,7 @@
 </head>
 <body>
 	<a class="skip-link" href="#main-content">Skip to main content</a>
-	<header class="page-header">
-		<div class="site-container header-content header-with-nav">
-			<div>
-				<p class="university-name">University of California, Davis</p>
-				<p class="site-name"><a class="site-home" href="index.html">Academic Affairs</a></p>
-			</div>
-			<a class="all-tools-link" href="index.html">All Tools <span aria-hidden="true">&rarr;</span></a>
-		</div>
-	</header>
+	<header id="header-placeholder" class="page-header"></header>
 	<main id="main-content" class="calculator-container">
 		<div class="page-intro">
 			<h1>Entitlement Leave Calculator</h1>
@@ -65,12 +59,7 @@
 		<p id="announcements" class="sr-only" role="status"></p>
 		<noscript><p>Enable JavaScript to use this calculator.</p></noscript>
 	</main>
-	<footer class="page-footer">
-		<div class="site-container footer-content">
-			<p>UC Davis <span aria-hidden="true">&middot;</span> Academic Affairs</p>
-			<p class="copyright">&copy; 2026 Regents of the University of California, Davis campus. All rights reserved.</p>
-		</div>
-	</footer>
+	<footer id="footer-placeholder" class="page-footer"></footer>
 	<template id="period-template">
 		<section class="leave-period">
 			<p class="sr-only" data-field="validation-message" role="status"></p>

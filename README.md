@@ -38,7 +38,18 @@ are in `vendor/`. Verify the download and pagination helpers with:
 node --test tests/entitlementcalculator-pdf.test.cjs
 ```
 
-`site.css` contains the shared Academic Affairs branding, header, and footer.
+`header.js` and `footer.js` supply the shared logo header and footer on all pages.
+Edit those files once to update the shared content everywhere. The logo remains
+non-clickable, and the footer year updates automatically.
+
+Each page loads both scripts with `defer` and provides the following landmarks:
+
+```html
+<header id="header-placeholder" class="page-header"></header>
+<footer id="footer-placeholder" class="page-footer"></footer>
+```
+
+`site.css` contains the shared Academic Affairs branding, header, and footer styles.
 Serve the pages over HTTP so the calculators can load their JSON date data.
 
 ## Updating calendar dates

@@ -1,22 +1,19 @@
-/**
- * Shared header!
- * This script injects the unified header into elements with id="header-placeholder"
- */
+'use strict';
 
-document.addEventListener('DOMContentLoaded', () => {
-    const placeholder = document.getElementById('header-placeholder');
-    if (!placeholder) return;
+// One source for the non-clickable Academic Affairs logo header on every page.
+(() => {
+	const header = document.getElementById('header-placeholder');
+	if (!header) return;
 
-    // index.html draws its own, more fun header, so this is only the restrained look every tool gets.
-    placeholder.innerHTML = `
-    <header class="ucd-header">
-        <div class="header-content">
-            <div class="header-logo-container">
-                <div class="uc-badge"></div>
-                <h1 class="header-title">Blue Cluster Tools</h1>
-            </div>
-            <a href="index.html" class="header-back-btn">Back to Index ➔</a>
-        </div>
-    </header>
-    `;
-});
+	const container = document.createElement('div');
+	container.className = 'site-container header-content';
+	const logo = document.createElement('img');
+	logo.className = 'site-logo';
+	// Resolve against this script so the logo also works from nested tool pages.
+	logo.src = new URL('assets/AA%20Logo%20-%20white.png', document.currentScript.src).href;
+	logo.alt = 'UC Davis Academic Affairs';
+	logo.width = 1164;
+	logo.height = 333;
+	container.append(logo);
+	header.replaceChildren(container);
+})();

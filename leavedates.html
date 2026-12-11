@@ -12,6 +12,8 @@
 
 	<link rel="stylesheet" href="shared-tools.css">
 	<link rel="stylesheet" href="site.css">
+	<script src="header.js" defer></script>
+	<script src="footer.js" defer></script>
 
 	<link rel="stylesheet" href="leavedates.css">
 	<script src="leavedates.js" defer></script>
@@ -21,15 +23,7 @@
 
 	<a class="skip-link" href="#main-content">Skip to main content</a>
 
-	<header class="page-header">
-		<div class="site-container header-content header-with-nav">
-			<div>
-				<p class="university-name">University of California, Davis</p>
-				<p class="site-name"><a class="site-home" href="index.html">Academic Affairs</a></p>
-			</div>
-			<a class="all-tools-link" href="index.html">All Tools <span aria-hidden="true">&rarr;</span></a>
-		</div>
-	</header>
+	<header id="header-placeholder" class="page-header"></header>
 
 	<main id="main-content" class="w-full max-w-4xl mx-auto p-4 md:p-8 space-y-6">
 
@@ -137,12 +131,7 @@
 		<div id="semester-panel" role="tabpanel" aria-labelledby="semester-tab" class="space-y-6" hidden></div>
 	</main>
 
-	<footer class="page-footer">
-		<div class="site-container footer-content">
-			<p>UC Davis <span aria-hidden="true">&middot;</span> Academic Affairs</p>
-			<p class="copyright">&copy; 2026 Regents of the University of California, Davis campus. All rights reserved.</p>
-		</div>
-	</footer>
+	<footer id="footer-placeholder" class="page-footer"></footer>
 
 	<div id="error-modal"
 		class="hidden fixed inset-0 bg-gray-600 bg-opacity-75 flex items-center justify-center p-4 z-50">
